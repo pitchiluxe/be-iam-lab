@@ -9,13 +9,13 @@ form.addEventListener('submit', async event => {
   button.disabled = true;
   button.textContent = 'Sending…';
   status.className = '';
-  status.textContent = '';
+  status.textContent = 'This can take up to a minute. Please keep the page open.';
   try {
     const response = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
       method: 'POST',
       headers: {'Content-Type': 'application/json', Accept: 'application/json'},
       body: JSON.stringify(Object.fromEntries(new FormData(form))),
-      signal: AbortSignal.timeout(30000)
+      signal: AbortSignal.timeout(120000)   // FormSubmit has taken a full minute to answer
     });
     const result = await response.json();
     if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
@@ -25,7 +25,9 @@ form.addEventListener('submit', async event => {
   } catch (error) {
     console.error('Request not sent:', error);
     status.className = 'bad';
-    status.textContent = 'Your request was not sent. Check your connection and try again in a few minutes.';
+    status.textContent = error.name === 'TimeoutError'
+      ? 'The form service did not answer, so your request may not have been sent. Please try again later.'
+      : 'Your request was not sent. Check your connection and try again in a few minutes.';
   }
   button.disabled = false;
   button.textContent = 'Send request';
