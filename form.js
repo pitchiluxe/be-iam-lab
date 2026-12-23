@@ -15,7 +15,7 @@ form.addEventListener('submit', async event => {
       method: 'POST',
       headers: {'Content-Type': 'application/json', Accept: 'application/json'},
       body: JSON.stringify(Object.fromEntries(new FormData(form))),
-      signal: AbortSignal.timeout(120000)   // FormSubmit has taken a full minute to answer
+      signal: AbortSignal.timeout(45000)   // FormSubmit often delivers the email without answering
     });
     const result = await response.json();
     if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
@@ -26,7 +26,7 @@ form.addEventListener('submit', async event => {
     console.error('Request not sent:', error);
     status.className = 'bad';
     status.textContent = error.name === 'TimeoutError'
-      ? 'The form service did not answer, so your request may not have been sent. Please try again later.'
+      ? 'Your request has probably arrived, but the form service did not confirm it. If you get no answer within three days, please send it again.'
       : 'Your request was not sent. Check your connection and try again in a few minutes.';
   }
   button.disabled = false;
