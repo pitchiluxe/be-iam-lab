@@ -1,0 +1,32 @@
+// Sends the request without leaving the page. If this script does not run, the form posts normally.
+const form = document.getElementById('form');
+const status = document.getElementById('status');
+const button = form.querySelector('button');
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (form._honey.value) return;
+  button.disabled = true;
+  button.textContent = 'Sending…';
+  status.className = '';
+  status.textContent = '';
+  try {
+    const response = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+      body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      signal: AbortSignal.timeout(30000)
+    });
+    const result = await response.json();
+    if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
+    status.className = 'good';
+    status.textContent = 'Request sent. Watch your email for the answer, and check your spam folder too.';
+    form.reset();
+  } catch (error) {
+    console.error('Request not sent:', error);
+    status.className = 'bad';
+    status.textContent = 'Your request was not sent. Check your connection and try again in a few minutes.';
+  }
+  button.disabled = false;
+  button.textContent = 'Send request';
+});

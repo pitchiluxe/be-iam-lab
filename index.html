@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Be_IAM Lab: hands-on identity and access management</title>
+<meta name="description" content="Nine virtual machines, 30 guided modules and 34 break-fix tickets for learning Active Directory, Entra ID, Okta and AWS IAM on your own PC. Request access.">
+<meta property="og:title" content="Be_IAM Lab">
+<meta property="og:description" content="Learn identity and access management by running a company's identity systems on your own PC.">
+<meta property="og:image" content="https://pitchiluxe.github.io/be-iam-lab/lab-guides.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href="#top"><img src="logo.png" alt="" width="34" height="34">Be_IAM Lab</a>
+    <nav aria-label="Page sections"><a href="#range">The range</a><a href="#courses">Courses</a><a href="#install">Installing</a></nav>
+    <a class="btn small" href="#request">Request access</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Run a company's identity systems on your own PC</h1>
+      <p class="lead">Be_IAM Lab builds a nine-machine Windows network for a fictional company, Meridian Global. You set up its Active Directory, connect it to Entra ID, Okta and AWS, then fix what breaks.</p>
+      <div class="actions"><a class="btn" href="#request">Request access</a><a class="btn quiet" href="#courses">See the courses</a></div>
+    </div>
+    <img class="shot" src="lab-guides.jpg" width="1280" height="800" alt="The lab portal showing the machine list, the first module of the Meridian Global course and a queue of incident tickets.">
+  </div>
+</section>
+
+<section id="range">
+  <div class="wrap">
+    <h2>Nine machines in three tiers</h2>
+    <p class="intro">The network follows the tiered admin model: whoever controls a tier controls everything below it. You open each desktop in the browser portal.</p>
+    <div class="map">
+      <div class="cloud"><h3>Cloud identity</h3><p>Your own free or trial accounts</p><ul><li>Microsoft Entra ID</li><li>Okta</li><li>AWS</li></ul></div>
+      <div class="tier t0"><div><h3>Tier 0</h3><p>Identity control</p></div><ul><li><b>DC01</b>Domain controller and DNS</li><li><b>IAM-ADMIN01</b>Privileged access workstation</li></ul></div>
+      <div class="tier t1"><div><h3>Tier 1</h3><p>Servers and apps</p></div><ul><li><b>APP01</b>Sync agents and helpdesk app</li></ul></div>
+      <div class="tier t2"><div><h3>Tier 2</h3><p>Staff computers</p></div><ul class="six"><li><b>HELP</b>Helpdesk</li><li><b>HR</b>Human Resources</li><li><b>FIN</b>Finance</li><li><b>ENG</b>Engineering</li><li><b>SALES</b>Sales</li><li><b>EXEC</b>Executive</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="tint">
+  <div class="wrap">
+    <h2>What you'll work through</h2>
+    <p class="intro">30 guided modules in three courses, and 34 tickets to diagnose and fix.</p>
+    <div class="courses">
+      <article><h3>Meridian Global range</h3><p class="count">12 modules, 22 tickets</p><p>Build the forest, join the computers and delegate the service desk. Then handle joiners, movers and leavers, lock down privileged access, and add Entra Connect, Okta and Conditional Access.</p></article>
+      <article><h3>IAM Analyst Pathway</h3><p class="count">11 modules over 12 weeks, 6 tickets</p><p>The daily work of an analyst: onboarding and offboarding, access reviews, separation of duties and sign-in troubleshooting. It ends with an account compromise investigation.</p></article>
+      <article><h3>AWS Cloud IAM</h3><p class="count">7 modules, 6 tickets</p><p>Least-privilege roles, permission boundaries, federation from Entra ID to IAM Identity Center, auditing with CloudTrail, and a leaked access key to contain.</p></article>
+    </div>
+    <div class="exam">
+      <div><h3>Studying for SC-300?</h3><p>The portal includes a 16-chapter course that follows Microsoft's four skill areas, a 4-week plan, and a 100-question practice exam that explains every answer.</p><p class="fine">Independent study material, not affiliated with or endorsed by Microsoft.</p></div>
+      <img class="shot" src="sc300.jpg" width="1280" height="800" loading="lazy" alt="The SC-300 study course in the portal, with chapters grouped by skill area.">
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap split">
+    <div>
+      <h2>Nothing installs until you agree</h2>
+      <p class="intro">The installer checks your PC, lists every change it will make, and waits for you to type YES.</p>
+      <ol class="steps">
+        <li><h3>Request access</h3><p>Send the form below. If you're approved, you get a private GitHub invitation and a download link.</p></li>
+        <li><h3>Run the installer</h3><p>It checks memory, disk space and required programs before changing anything.</p></li>
+        <li><h3>Read and agree</h3><p>After your YES, it downloads Windows Server from Microsoft and builds the machines. This takes 1 to 2 hours.</p></li>
+        <li><h3>Start the first module</h3><p>Open the lab from its desktop shortcut. You can remove everything later with the uninstaller.</p></li>
+      </ol>
+    </div>
+    <div class="needs">
+      <h3>What your PC needs</h3>
+      <dl>
+        <div><dt>Windows</dt><dd>10 or 11, 64-bit, with virtualization on</dd></div>
+        <div><dt>Memory</dt><dd>24 GB recommended, 16 GB minimum</dd></div>
+        <div><dt>Free space on C:</dt><dd>65 GB for three machines, 95 GB for all nine</dd></div>
+        <div><dt>Programs</dt><dd>VMware Workstation Pro, Docker Desktop, Python 3.10+</dd></div>
+        <div><dt>Windows 11</dt><dd>Microsoft's ISO file, plus your own licence keys</dd></div>
+      </dl>
+      <p class="fine">Windows isn't included. The two servers use Microsoft's free evaluation of Windows Server 2022.</p>
+    </div>
+  </div>
+</section>
+
+<section id="request" class="request">
+  <div class="wrap split">
+    <div>
+      <h2>Request access</h2>
+      <p class="intro">Each request is read by Erick Omari, who built the lab. The answer comes to the email address you enter.</p>
+      <p>You need a free GitHub account, because the download is in a private repository. <a href="https://github.com/signup">Create a GitHub account</a></p>
+    </div>
+    <form id="form" action="https://formsubmit.co/erickomari243@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Be_IAM Lab access request">
+      <input type="hidden" name="_template" value="table">
+      <p class="trap" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label for="name">Full name</label>
+      <input id="name" name="name" autocomplete="name" required maxlength="100">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
+      <label for="github">GitHub username</label>
+      <input id="github" name="github_username" required maxlength="39" pattern="[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}" title="Letters, numbers and single hyphens, without the @" autocapitalize="none" spellcheck="false">
+      <label for="reason">What do you want to use the lab for?</label>
+      <textarea id="reason" name="reason" rows="4" required maxlength="1000"></textarea>
+      <label class="check"><input type="checkbox" name="agrees" value="Yes" required><span>I understand the lab creates virtual machines on my PC after I agree in the installer, and I won't share the download.</span></label>
+      <button class="btn" type="submit">Send request</button>
+      <p id="status" role="status"></p>
+      <p class="fine">Your details are sent to Erick through FormSubmit, an outside form service, and used only to answer your request.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Built by <strong>Erick Omari</strong></p><p>Microsoft, Windows, Entra, Okta, AWS and VMware are trademarks of their owners. This is an independent training project.</p></div></footer>
+<script src="form.js"></script>
+</body>
+</html>
