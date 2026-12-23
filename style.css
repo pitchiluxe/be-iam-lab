@@ -58,6 +58,11 @@ section { padding: 84px 0; }
 .exam { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; margin-top: 72px; }
 .exam h3 { font-size: 1.5rem; }
 .exam p { margin-top: 12px; }
+.certs { margin-top: 72px; }
+.certs h3 { font-size: 1.5rem; }
+.certs p { margin-top: 12px; max-width: 68ch; }
+.cert-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+.cert-pair img { border: 1px solid var(--line); box-shadow: 0 12px 30px rgb(20 40 74 / .14); }
 
 .split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
 .steps { padding: 0; list-style: none; counter-reset: step; }
@@ -93,7 +98,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   section { padding: 60px 0; }
   nav { display: none; }
   .hero { padding-top: 48px; }
-  .courses, .exam, .split { grid-template-columns: 1fr; gap: 36px; }
+  .courses, .exam, .split, .cert-pair { grid-template-columns: 1fr; gap: 36px; }
   .cloud, .tier { grid-template-columns: 1fr; gap: 12px; }
   .cloud p, .cloud ul { grid-column: 1; grid-row: auto; }
   .tier li { max-width: none; }
