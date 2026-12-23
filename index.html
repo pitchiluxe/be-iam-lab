@@ -109,6 +109,9 @@
       <label for="reason">What do you want to use the lab for?</label>
       <textarea id="reason" name="reason" rows="4" required maxlength="1000"></textarea>
       <label class="check"><input type="checkbox" name="agrees" value="Yes" required><span>I understand the lab creates virtual machines on my PC after I agree in the installer, and I won't share the download.</span></label>
+      <!-- Shown at the end of the request email. Steps only, never a command to paste: anyone can forge a form email. -->
+      <input type="hidden" name="to_approve" value="Double-click 'Be_IAM Lab - Access' on your desktop, choose 1, and type the GitHub username above. Then paste the copied reply into an email to them.">
+      <input type="hidden" name="to_remove_later" value="Open the same shortcut, choose 2, and type their GitHub username.">
       <button class="btn" type="submit">Send request</button>
       <p id="status" role="status"></p>
       <p class="fine">Your details are sent to Erick through FormSubmit, an outside form service, and used only to answer your request.</p>
