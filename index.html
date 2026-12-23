@@ -70,7 +70,7 @@
       <p class="intro">The installer checks your PC, lists every change it will make, and waits for you to type YES.</p>
       <ol class="steps">
         <li><h3>Request access</h3><p>Send the form below. If you're approved, you get a private GitHub invitation and a download link.</p></li>
-        <li><h3>Run the installer</h3><p>It checks memory, disk space and required programs before changing anything.</p></li>
+        <li><h3>Run the installer</h3><p>It checks your PC, shows the terms of use, and asks you to sign in with your approved GitHub account.</p></li>
         <li><h3>Read and agree</h3><p>After your YES, it downloads Windows Server from Microsoft and builds the machines. This takes 1 to 2 hours.</p></li>
         <li><h3>Start the first module</h3><p>Open the lab from its desktop shortcut. You can remove everything later with the uninstaller.</p></li>
       </ol>
@@ -94,7 +94,7 @@
     <div>
       <h2>Request access</h2>
       <p class="intro">Each request is read by Erick Omari, who built the lab. The answer comes to the email address you enter.</p>
-      <p>You need a free GitHub account, because the download is in a private repository. <a href="https://github.com/signup">Create a GitHub account</a></p>
+      <p>You need a free GitHub account, because the download is private and the lab checks that your account is approved. A copy from someone else won't install. <a href="https://github.com/signup">Create a GitHub account</a></p>
     </div>
     <form id="form" action="https://formsubmit.co/erickomari243@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="Be_IAM Lab access request">
@@ -108,7 +108,7 @@
       <input id="github" name="github_username" required maxlength="39" pattern="[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}" title="Letters, numbers and single hyphens, without the @" autocapitalize="none" spellcheck="false">
       <label for="reason">What do you want to use the lab for?</label>
       <textarea id="reason" name="reason" rows="4" required maxlength="1000"></textarea>
-      <label class="check"><input type="checkbox" name="agrees" value="Yes" required><span>I understand the lab creates virtual machines on my PC after I agree in the installer, and I won't share the download.</span></label>
+      <label class="check"><input type="checkbox" name="agrees" value="Yes" required><span>I understand the lab creates virtual machines on my PC after I agree in the installer, that my copy is for me only, and that the lab checks my GitHub approval.</span></label>
       <!-- Shown at the end of the request email. Steps only, never a command to paste: anyone can forge a form email. -->
       <input type="hidden" name="to_approve" value="Double-click 'Be_IAM Lab - Access' on your desktop, choose 1, and type the GitHub username above. Then paste the copied reply into an email to them.">
       <input type="hidden" name="to_remove_later" value="Open the same shortcut, choose 2, and type their GitHub username.">
